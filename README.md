@@ -20,6 +20,7 @@ El material está organizado en una serie de notebooks de Jupyter que cubren con
 
 Repository for the **Computational Methods in Physics** course.
 
-The material is organized as a series of Jupyter notebooks covering scientific programming, numerical methods, and computational applications to physics problems.
+The material is organized as a series of Jupyter notebooks covering scientific programming, numerical methods, and computational applications to physics problems. 
+Note: This text was translated using Claude and may require further revision. Please check the Spanish version if any inconsistencies are found.
 
 👉 **[Go to the English material](./EN/)**
